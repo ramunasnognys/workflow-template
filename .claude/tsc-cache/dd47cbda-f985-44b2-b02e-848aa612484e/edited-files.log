@@ -1,0 +1,16 @@
+1762461718:/Users/ramunasnognys/Developer/workspace/workflow-template/package.json:root
+1762461718:/Users/ramunasnognys/Developer/workspace/workflow-template/tsconfig.json:root
+1762461718:/Users/ramunasnognys/Developer/workspace/workflow-template/tailwind.config.ts:root
+1762461718:/Users/ramunasnognys/Developer/workspace/workflow-template/postcss.config.mjs:root
+1762461719:/Users/ramunasnognys/Developer/workspace/workflow-template/next.config.ts:root
+1762461719:/Users/ramunasnognys/Developer/workspace/workflow-template/.gitignore:root
+1762461734:/Users/ramunasnognys/Developer/workspace/workflow-template/app/globals.css:app
+1762461734:/Users/ramunasnognys/Developer/workspace/workflow-template/app/layout.tsx:app
+1762461734:/Users/ramunasnognys/Developer/workspace/workflow-template/app/page.tsx:app
+1762461830:/Users/ramunasnognys/Developer/workspace/workflow-template/app/personnel/page.tsx:app
+1762461830:/Users/ramunasnognys/Developer/workspace/workflow-template/app/personnel/add/page.tsx:app
+1762461854:/Users/ramunasnognys/Developer/workspace/workflow-template/app/personnel/[id]/edit/page.tsx:app
+1762461883:/Users/ramunasnognys/Developer/workspace/workflow-template/app/teams/page.tsx:app
+1762461883:/Users/ramunasnognys/Developer/workspace/workflow-template/app/teams/add/page.tsx:app
+1762461914:/Users/ramunasnognys/Developer/workspace/workflow-template/app/teams/[id]/page.tsx:app
+1762461914:/Users/ramunasnognys/Developer/workspace/workflow-template/app/teams/[id]/edit/page.tsx:app
